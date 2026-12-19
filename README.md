@@ -1,4 +1,6 @@
 # Monte Carlo Option Pricing vs. Black-Scholes
+#### Video Demo: <URL HERE>
+#### Description:
 
 A European call option is priced two independent ways and cross-checked
 against each other:
@@ -52,7 +54,7 @@ pip install -r requirements.txt
 ## Usage
 
 ```bash
-python monte_carlo_options.py
+python project.py
 ```
 
 This prices a call option (`S0=100, K=100, r=4%, sigma=20%, T=1 year`),
@@ -89,3 +91,10 @@ Comparison across strikes:
 ## Requirements
 
 See `requirements.txt` (NumPy, SciPy, Matplotlib).
+
+
+## CS50P final project files
+
+- `project.py` contains `main` and the pricing, simulation, payoff, discounting, comparison and plotting functions.
+- `test_project.py` contains pytest tests for the Black-Scholes formula, payoff, discounted Monte Carlo price, simulated path shape and tolerance check.
+- `requirements.txt` lists NumPy, SciPy and Matplotlib.
