@@ -1,5 +1,5 @@
 # Monte Carlo Option Pricing vs. Black-Scholes
-#### Video Demo: <URL HERE>
+#### Video Demo: https://youtu.be/LZ1XlI2z88w
 #### Description:
 
 A European call option is priced two independent ways and cross-checked
